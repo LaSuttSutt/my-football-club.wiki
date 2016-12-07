@@ -1,0 +1,11 @@
+# Verwaltung
+* Benutzer
+* Personen
+* Mitglieder
+* Trainer
+* Spieler
+* Mannschaften
+* Plätze
+* Kabinen
+* Belegung
+* Feste/Veranstaltungen
